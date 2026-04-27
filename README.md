@@ -2,6 +2,12 @@
 
 > A lightweight, powerful Paper Minecraft plugin that lets server administrators set **maximum enchantment levels** and **disable specific potion effects** — compatible with Minecraft 1.18 through the latest version.
 
+[![GitHub Release](https://img.shields.io/github/v/release/Ariqq123/EEM?style=for-the-badge&logo=github&color=4A90D9&label=Download)](https://github.com/Ariqq123/EEM/releases/latest)
+[![License: MIT](https://img.shields.io/badge/License-MIT-brightgreen?style=for-the-badge)](LICENSE)
+[![Java 17+](https://img.shields.io/badge/Java-17%2B-orange?style=for-the-badge&logo=openjdk)](https://adoptium.net/)
+[![Minecraft 1.18+](https://img.shields.io/badge/Minecraft-1.18%2B-62B47A?style=for-the-badge&logo=minecraft)](https://papermc.io/)
+[![Paper API](https://img.shields.io/badge/API-Paper-004C97?style=for-the-badge)](https://papermc.io/)
+
 ---
 
 ## Features
