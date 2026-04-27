@@ -1,0 +1,15 @@
+name: EEM
+version: 1.0.0
+main: com.azreyzaako.eem.EEM
+api-version: '1.18'
+author: azreyzaako
+description: Enchant & Effect Manager (EEM)
+commands:
+  eem:
+    description: Main command for EEM.
+    permission: eem.admin
+    usage: /eem reload
+permissions:
+  eem.admin:
+    description: Allows reloading the plugin configuration.
+    default: op

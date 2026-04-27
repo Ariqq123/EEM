@@ -1,0 +1,14 @@
+# EEM (Enchant & Effect Manager) Configuration
+# Author: azreyzaako
+
+# Map of enchantment limits. Use their namespaced IDs.
+# Setting the value to 0 completely disables the enchantment.
+enchantment-limits:
+  "minecraft:mending": 0
+  "minecraft:sharpness": 3
+  "minecraft:protection": 2
+
+# List of disabled potion effects. Use their namespaced IDs.
+disabled-effects:
+  - "minecraft:invisibility"
+  - "minecraft:strength"
