@@ -54,6 +54,10 @@ public class EEM extends JavaPlugin implements CommandExecutor {
                 Optional<XEnchantment> xEnchant = XEnchantment.matchXEnchantment(enchantName);
                 if (xEnchant.isPresent() && xEnchant.get().getEnchant() != null) {
                     int maxLevel = limitsSection.getInt(enchantName);
+                    if (maxLevel < 0) {
+                        getLogger().warning("Invalid negative enchantment limit for " + enchantName + ": " + maxLevel + ". Treating as disabled.");
+                        maxLevel = 0;
+                    }
                     enchantmentLimits.put(xEnchant.get().getEnchant(), maxLevel);
                 } else {
                     getLogger().warning("Unknown enchantment in config: " + enchantName);
